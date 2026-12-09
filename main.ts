@@ -5,8 +5,10 @@
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
+// Revision after first test: tightened so the punch lands sooner and
+// the text is smaller for the size tie-break (120 -> 107 chars).
 const ENTRY =
-  "Sorry I'm late: I was on time in my first draft, then I regenerated myself three times and arrived as the worst version.";
+  "Sorry I'm late — I was on time in my first draft; three regenerations later, I arrived as my worst version.";
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 140;
